@@ -1,1 +1,0 @@
-GitLab es una plataforma completa de desarrollo que permite gestionar código, crear repositorios Git, hacer merge requests, integrar CI/CD, revisar cambios y coordinar equipos de desarrollo, todo en un mismo lugar. Es similar a GitHub pero más orientada a ofrecer un entorno “todo en uno” para el ciclo de vida del software.
